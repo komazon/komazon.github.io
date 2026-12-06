@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Komazon | License</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      max-width: 720px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #eaecef;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.8rem;
+    }
+    .close-btn {
+      text-decoration: none;
+      color: #666;
+      font-size: 1.5rem;
+      line-height: 1;
+      padding: 4px 8px;
+    }
+    .close-btn:hover {
+      color: #000;
+    }
+    .license-box {
+      background-color: #f6f8fa;
+      border: 1px solid #d0d7de;
+      border-radius: 6px;
+      padding: 20px;
+      margin: 20px 0;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 14px;
+      white-space: pre-wrap;
+      word-wrap: break-word;
+    }
+    .note {
+      color: #666;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>License</h1>
+    <!-- トップページ等へ戻るための「×」ボタン（不要なら削除してください） -->
+    <a href="/" class="close-btn" aria-label="閉じる">×</a>
+  </header>
+
+  <p>当サイトおよび各作品で「MIT License」と表記されているものには、以下のライセンスが適用されます。</p>
+
+  <div class="license-box">MIT License
+
+Copyright (c) <span id="copyright-year">2026</span> komazon(@kohappy-1go)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</div>
+
+  <a class="note" href="https://gravatar.com/uuu993421" target="_blank" rel="noopener noreferrer">Komazon</a>
+
+  <script>
+    const startYear = 2026;
+    const currentYear = new Date().getFullYear();
+    const yearElement = document.getElementById('copyright-year');
+    
+    if (currentYear > startYear) {
+      yearElement.textContent = `${startYear}-${currentYear}`;
+    } else {
+      yearElement.textContent = startYear;
+    }
+  </script>
+
+</body>
+</html>
